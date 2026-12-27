@@ -1,0 +1,83 @@
+Freefall License 1.0
+(Giovanni Di Nisio's version of Freefall)
+
+Copyright (c) 2026 Giovanni Di Nisio. All rights reserved, except as said below.
+
+This file has two parts. Part 1 covers this version of Freefall. Part 2 is the
+notice of the original Freefall project, which this version is built on.
+
+
+PART 1. THIS VERSION
+
+"The Owner" is Giovanni Di Nisio. "This Version" is everything in this
+repository, and every app or package built from it, that the Owner owns or has
+the right to license, including the Owner's changes to and selection of the
+original project. It does not include the material in Part 2 or other people's
+software, which keep their own licenses.
+
+1. What you may do. You may install and run This Version, free of charge, for
+   yourself or in your own work or organization. You may make the copies needed
+   for that, including building the app unchanged from source, and one backup.
+   You may read the source code.
+
+2. What only the Owner may do. Without the Owner's written permission you may
+   not:
+   a. sell, rent, sublicense or charge for This Version, or offer it to others
+      as part of a paid product or as a hosted service;
+   b. publish, share or pass on copies of This Version, changed or unchanged;
+   c. change This Version or make other works from it;
+   d. remove or alter this license or any copyright notice.
+
+3. Your settings and results are yours. Changing the settings, playbooks and
+   configuration files Freefall provides for its users is not a change to This
+   Version. The Owner claims no rights in what you make by using it.
+
+4. Rights you cannot lose. Nothing here limits rights that the law gives you
+   and that cannot be waived, or rights you have in the original project under
+   Part 2.
+
+5. Changes offered to the Owner. Sending the Owner a change needs the Owner's
+   permission first, and is covered by a separate written agreement
+   (CONTRIBUTING.md).
+
+6. Ending. These permissions end if you break these terms and do not put it
+   right within 30 days of being told. You must then stop using This Version
+   and delete your copies.
+
+7. No warranty. THIS VERSION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED. IT SEES THE SCREEN AND OPERATES THE COMPUTER IT RUNS ON.
+   AS FAR AS THE LAW ALLOWS, THE OWNER IS NOT LIABLE FOR ANY CLAIM, DAMAGE OR
+   LOSS ARISING FROM IT OR FROM ITS USE.
+
+To ask for permission, open an issue at https://github.com/gdinisio/Freefall or
+write to the Owner through that GitHub account.
+
+
+PART 2. THE ORIGINAL PROJECT
+
+This Version is built on Freefall by Walid Boulanouar and the Freefall
+contributors, https://github.com/walidboulanouar/freefall. Their work stays
+under the MIT License below. Part 1 takes away nothing that it grants for their
+work. NOTICE.md says which parts came from where.
+
+MIT License
+
+Copyright (c) 2026 Freefall contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
